@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Playwright
+playwright-report/
+test-results/
